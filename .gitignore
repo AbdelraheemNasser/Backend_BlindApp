@@ -1,0 +1,32 @@
+# Node modules
+node_modules/
+
+# Audio files
+audio/
+!audio/.gitkeep
+
+# Data files (optional - remove if you want to commit sample data)
+# data/
+
+# Environment variables
+.env
+
+# Logs
+*.log
+npm-debug.log*
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+
+# Whisper cache
+.cache/
